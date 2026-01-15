@@ -3,7 +3,7 @@
 This repository describes the architecture and setup of an event-driven microservices system.
 
 ## Services
-- Orders Service – https://github.com/<ORG_NAME>/orders-service
+- Orders Service – https://github.com/dotnet-roadmap-system/orders-service
 
 ## Tech Stack
 - ASP.NET Core (.NET 8)
